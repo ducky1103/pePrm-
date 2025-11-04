@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "pe",
+    "name": "Vũ Minh Đức -SE182942",
     "slug": "pe",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -16,6 +16,8 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.ducky1103.pe",
+      "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -24,6 +26,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f2c8075e-9264-43e2-a2d5-73dffba57e8c"
+      }
     }
   }
 }
